@@ -3,6 +3,7 @@
 > **Voice-First Financial Assistance Platform for Indian Smallholder Farmers**
 
 [![Live Demo](https://img.shields.io/badge/demo-seva--voice.vercel.app-153f32?style=for-the-badge&logo=vercel)](https://seva-voice.vercel.app/)
+[![One-Page Pitch](https://img.shields.io/badge/pitch-one--page_PDF-15803d?style=for-the-badge)](PITCH.pdf)
 [![Frontend](https://img.shields.io/badge/frontend-React_19_•_Vite_8_•_Tailwind_v4-61DAFB?style=for-the-badge&logo=react)](frontend/)
 [![Backend](https://img.shields.io/badge/backend-Node.js_20+_•_Express_5-339933?style=for-the-badge&logo=nodedotjs)](backend/)
 [![Database](https://img.shields.io/badge/database-MongoDB_Atlas_•_Mongoose_9-47A248?style=for-the-badge&logo=mongodb)](backend/src/models/)
@@ -10,7 +11,10 @@
 [![LLM Extraction](https://img.shields.io/badge/LLM-Gemini_1.5_Flash_•_NLP_Fallback-4285F4?style=for-the-badge&logo=google)](backend/src/services/requestExtractor.js)
 [![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg?style=for-the-badge)](backend/package.json)
 
+
 **Live Demo:** [https://seva-voice.vercel.app/](https://seva-voice.vercel.app/)  
+**One-Page Solution Pitch:** [PITCH.pdf](PITCH.pdf) 
+
 Frontend deployed on **Vercel**, Backend API on **Render**, and Database hosted on **MongoDB Atlas**.
 
 ---
